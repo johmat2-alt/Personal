@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For You</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #111, #1c1c1c);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Georgia", serif;
+        color: white;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .card {
+        padding: 60px;
+        border: 1px solid rgba(255,255,255,0.2);
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        background: rgba(255,255,255,0.05);
+        box-shadow: 0 0 40px rgba(255,255,255,0.1);
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+        font-size: 38px;
+        font-weight: normal;
+        letter-spacing: 2px;
+        margin-bottom: 30px;
+    }
+
+    p {
+        font-size: 18px;
+        opacity: 0.8;
+        margin-bottom: 40px;
+    }
+
+    button {
+        padding: 12px 30px;
+        font-size: 16px;
+        border: 1px solid white;
+        background: transparent;
+        color: white;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+    button:hover {
+        background: white;
+        color: black;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>To The One Who Makes My World Softer</h1>
+    <p>In a world full of ordinary days,<br>
+    you are my favourite one.</p>
+    <button onclick="showMessage()">Open</button>
+</div>
+
+<script>
+function showMessage() {
+    document.querySelector(".card").innerHTML = `
+        <h1>Will You Be My Valentine?</h1>
+        <p>No pressure.<br>Only sincerity.<br><br>Just you and me.</p>
+    `;
+}
+</script>
+
+</body>
+</html>
